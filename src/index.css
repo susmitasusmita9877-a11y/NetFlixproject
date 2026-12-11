@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply min-h-screen text-white;
+  background:
+    radial-gradient(ellipse at 80% -10%, rgba(229, 9, 20, 0.16), transparent 38%),
+    radial-gradient(ellipse at 0% 40%, rgba(95, 55, 119, 0.12), transparent 34%),
+    #090a0f;
+  color: #f5f5f7;
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+::selection {
+  color: #fff;
+  background: rgba(229, 9, 20, 0.7);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #f3bb59;
+  outline-offset: 3px;
+}
+
+.cinema-dashboard {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(229, 9, 20, 0.08), transparent 42%),
+    linear-gradient(180deg, rgba(10, 11, 16, 0.2), #090a0f 65%);
+}
+
+.cinema-navbar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(9, 10, 15, 0.82);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.24);
+}
+
+.cinema-brand {
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 24px rgba(229, 9, 20, 0.35);
+}
+
+.cinema-logout {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 5px 18px rgba(229, 9, 20, 0.18);
+}
+
+.cinema-search {
+  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.045);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.cinema-search:focus {
+  border-color: rgba(243, 187, 89, 0.8);
+  box-shadow: 0 0 0 4px rgba(243, 187, 89, 0.1);
+}
+
+.cinema-dashboard .text-netflix-red {
+  color: #f3bb59;
+}
+
+.cinema-dashboard .bg-netflix-red,
+.cinema-dashboard button.bg-netflix-red:hover {
+  color: #17120a;
+  background-color: #f3bb59;
+}
+
+.cinema-dashboard button.bg-netflix-red:hover {
+  background-color: #ffd27b;
+}
+
+.movie-card {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(155deg, rgba(31, 32, 40, 0.98), rgba(17, 18, 24, 0.98));
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.movie-card:hover {
+  border-color: rgba(243, 187, 89, 0.42);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42), 0 0 22px rgba(243, 187, 89, 0.08);
+}
+
+.movie-card-poster {
+  transition: filter 250ms ease, transform 450ms ease;
+}
+
+.movie-card:hover .movie-card-poster {
+  filter: saturate(1.12);
+  transform: scale(1.025);
+}
+
+.movie-card-book {
+  color: #17120a;
+  background: linear-gradient(110deg, #f3bb59, #ffd27b);
+}
+
+.movie-card-book:hover {
+  background: linear-gradient(110deg, #ffd27b, #ffe2a8);
+}
+
+.auth-page {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(229, 9, 20, 0.17), transparent 44%),
+    radial-gradient(ellipse at 100% 100%, rgba(95, 55, 119, 0.14), transparent 38%),
+    #090a0f;
+}
+
+.auth-panel {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, rgba(27, 28, 36, 0.94), rgba(15, 16, 22, 0.96));
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(18px);
+}
+
+.auth-panel::before {
+  position: absolute;
+  top: 0;
+  right: 12%;
+  left: 12%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(243, 187, 89, 0.8), transparent);
+  content: "";
+}
+
+.auth-input {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.055);
+  transition: border-color 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+
+.auth-input:focus {
+  border-color: rgba(243, 187, 89, 0.75);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 0 4px rgba(243, 187, 89, 0.1);
+}
+
+.auth-submit {
+  color: #17120a;
+  background: linear-gradient(110deg, #f3bb59, #ffd27b);
+  box-shadow: 0 8px 22px rgba(243, 187, 89, 0.17);
+}
+
+.auth-submit:hover {
+  background: linear-gradient(110deg, #ffd27b, #ffe2a8);
+  transform: translateY(-1px);
+}
+
+.auth-link {
+  color: #f3bb59;
+}
+
+.booking-dialog {
+  border-color: rgba(243, 187, 89, 0.2);
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(243, 187, 89, 0.07), transparent 35%),
+    linear-gradient(145deg, #1d1e26, #111218);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
